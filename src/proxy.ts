@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 
 const { WEATHER_API_KEY } = process.env;
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const { nextUrl } = request;
   if (nextUrl.pathname.startsWith("/api-weather")) {
     return NextResponse.rewrite(
