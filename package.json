@@ -31,10 +31,6 @@
     "@types/node": "^25.6.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "eslint": "^8.57.0",
-    "eslint-config-next": "14.2.1",
-    "eslint-config-prettier": "^9.1.0",
-    "prettier": "^3.8.3",
     "server-only": "^0.0.1",
     "typescript": "^6.0.3"
   }

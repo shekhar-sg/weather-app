@@ -1,9 +1,9 @@
 "use client";
-import SectionWrapper from "@/commonComponents/section-wrapper";
 import CurrentWeatherCard from "@c/homePage/current-weather-card";
 import ForecastWeatherSwiper from "@c/homePage/forecast-weather-swiper";
-import { use, useEffect } from "react";
 import { useAppConfig } from "@c/layout";
+import { use, useEffect } from "react";
+import SectionWrapper from "@/commonComponents/section-wrapper";
 
 interface CityPageProps {
   params: Promise<{

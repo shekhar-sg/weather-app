@@ -1,4 +1,3 @@
-import { ThemeOptions } from "@mui/material";
+import type { ThemeOptions } from "@mui/material";
 
-export const typography: ThemeOptions["typography"] = {
-};
+export const typography: ThemeOptions["typography"] = {};

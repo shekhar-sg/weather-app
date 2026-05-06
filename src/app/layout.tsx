@@ -1,6 +1,6 @@
-import { ReactNode } from "react";
-import ThemeRegistry from "@theme/theme-registry";
 import BaseLayout from "@c/layout";
+import ThemeRegistry from "@theme/theme-registry";
+import type { ReactNode } from "react";
 import "../../node_modules/swiper/swiper-bundle.css";
 
 interface RootLayoutProps {

@@ -1,8 +1,8 @@
 "use client";
-import { AppRouterCacheProvider } from "@mui/material-nextjs/v13-appRouter";
-import { ReactNode } from "react";
 import { CssBaseline, ThemeProvider } from "@mui/material";
+import { AppRouterCacheProvider } from "@mui/material-nextjs/v13-appRouter";
 import materialTheme, { ThemeType } from "@theme/index";
+import type { ReactNode } from "react";
 
 interface ThemeRegistryProps {
   children: ReactNode;

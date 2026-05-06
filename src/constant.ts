@@ -29,7 +29,7 @@ export interface WeatherPathOptions {
 
 export const weatherPath = (
   api: "forecast" | "weather",
-  options: WeatherPathOptions,
+  options: WeatherPathOptions
 ) => {
   options.units = options.units || "metric";
   return `/api-weather/data/2.5/${api}${createSearchParams({

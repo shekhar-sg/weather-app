@@ -6,9 +6,7 @@ const { WEATHER_API_KEY } = process.env;
 export function proxy(request: NextRequest) {
   const { nextUrl } = request;
   if (nextUrl.pathname.startsWith("/api-weather")) {
-    return NextResponse.rewrite(
-      `${nextUrl.href}&appid=${WEATHER_API_KEY}`,
-    );
+    return NextResponse.rewrite(`${nextUrl.href}&appid=${WEATHER_API_KEY}`);
   }
 
   return NextResponse.next();
