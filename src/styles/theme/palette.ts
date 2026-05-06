@@ -1,4 +1,4 @@
-import { PaletteMode, ThemeOptions } from "@mui/material";
+import type { PaletteMode, ThemeOptions } from "@mui/material";
 
 export const palette = (mode: PaletteMode): ThemeOptions["palette"] => ({
   mode,

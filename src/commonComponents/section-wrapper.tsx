@@ -1,4 +1,4 @@
-import { Stack, StackProps } from "@mui/material";
+import { Stack, type StackProps } from "@mui/material";
 
 export interface SectionWrapperProps extends StackProps {}
 

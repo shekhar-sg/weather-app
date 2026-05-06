@@ -1,7 +1,7 @@
 "use client";
 import { styled } from "@mui/system";
 import Image from "next/image";
-import { ComponentProps } from "react";
+import type { ComponentProps } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 
 export const MaterialImage = styled(Image)({});

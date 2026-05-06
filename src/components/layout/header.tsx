@@ -1,3 +1,4 @@
+import { useAppConfig } from "@c/layout";
 import {
   AppBar,
   ToggleButton,
@@ -6,7 +7,6 @@ import {
   Typography,
 } from "@mui/material";
 import Link from "next/link";
-import { useAppConfig } from "@c/layout";
 
 const Header = () => {
   const { unit, setUnit } = useAppConfig();
